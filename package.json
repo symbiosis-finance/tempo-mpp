@@ -65,7 +65,26 @@
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild"
-    ]
+    ],
+    "overrides": {
+      "fast-uri": "^3.1.5",
+      "nanoid": "^3.3.17",
+      "js-yaml": "^4.3.1",
+      "ip-address": "^10.3.1",
+      "postcss": "^8.5.18",
+      "react-server-dom-webpack": "^19.2.8",
+      "undici": "^6.27.0",
+      "form-data": "^4.0.6",
+      "hono": "^4.12.25",
+      "vite": "^8.0.16",
+      "axios": "^1.16.0",
+      "@vitejs/plugin-rsc": "^0.5.26",
+      "path-to-regexp": "^8.4.0",
+      "express-rate-limit": "^8.2.2",
+      "rollup": "^4.59.0",
+      "ws": "^8.21.0",
+      "image-size": "npm:image-size-next@^2.1.0"
+    }
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm check"
