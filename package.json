@@ -82,7 +82,8 @@
       "path-to-regexp": "^8.4.0",
       "express-rate-limit": "^8.2.2",
       "rollup": "^4.59.0",
-      "ws": "^8.21.0"
+      "ws": "^8.21.0",
+      "image-size": "npm:image-size-next@^2.1.0"
     }
   },
   "simple-git-hooks": {
